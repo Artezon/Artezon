@@ -19,9 +19,15 @@
 
 ### ✨ My skills ✨
 <a href="https://github.com/Artezon#gh-light-mode-only">
-  <img alt="My skills" src="https://skillicons.dev/icons?i=python,html,css,javascript,typescript,vuejs,pinia,nodejs,vite,rust,tauri,golang,fastapi,bots,java,kotlin,cs,postgresql,sqlite,flutter,qt,linux,photoshop&perline=7&theme=light" />
+  <img alt="My skills" src="https://skillicons.dev/icons?i=python,html,css,javascript,typescript,vuejs,nodejs,rust,tauri,golang,fastapi,java,kotlin,cs,linux,docker,postgresql,sqlite,bots,flutter,pinia&perline=7&theme=light" />
 <a href="https://github.com/Artezon#gh-dark-mode-only">
-  <img alt="My skills" src="https://skillicons.dev/icons?i=python,html,css,javascript,typescript,vuejs,pinia,nodejs,vite,rust,tauri,golang,fastapi,bots,java,kotlin,cs,postgresql,sqlite,flutter,qt,linux,photoshop&perline=7&theme=dark" />
+  <img alt="My skills" src="https://skillicons.dev/icons?i=python,html,css,javascript,typescript,vuejs,nodejs,rust,tauri,golang,fastapi,java,kotlin,cs,linux,docker,postgresql,sqlite,bots,flutter,pinia&perline=7&theme=dark" />
+</a>
+
+<a href="https://github.com/Artezon#gh-light-mode-only">
+  <img alt="My skills" src="https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=Artezon&fields=repo%2Cstars%2Cpr_title%2Cstatus%2Ccreated_date%2Cmerged_date&theme=light" />
+<a href="https://github.com/Artezon#gh-dark-mode-only">
+  <img alt="My skills" src="https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=Artezon&fields=repo%2Cstars%2Cpr_title%2Cstatus%2Ccreated_date%2Cmerged_date&theme=dark" />
 </a>
 
 </div>
