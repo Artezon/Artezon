@@ -7,8 +7,7 @@
 
 🧑‍💻 I'm a software developer from Russia.<br>
 👤 My nickname is `Artezon`.<br>
-⚡ Interested in coding, machine learning, UI design, video games,<br>music, nature, languages, movies, anime and manga.<br>
-😸 I like cats :3<br>
+😸 Meow :3<br>
 
 <a href="#"><img src="https://img.shields.io/badge/Homepage_(no_website_yet)-6662B1?style=for-the-badge" alt="Homepage (coming soon)" title="https://..."/></a><br>
 <a href="https://t.me/artezon"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" title="@artezon"/></a>
@@ -25,9 +24,9 @@
 </a>
 
 <a href="https://github.com/Artezon#gh-light-mode-only">
-  <img alt="My skills" src="https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=Artezon&fields=repo%2Cstars%2Cpr_title%2Cstatus%2Ccreated_date%2Cmerged_date&theme=light" />
+  <img alt="My skills" src="https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=Artezon&limit=50&sort=stars_desc%2Cmerged_desc&stats=merged_pr&fields=repo%2Cstars%2Cpr_numbers%2Ctotal%2Cmerged&mode=repo-aggregate&theme=light" />
 <a href="https://github.com/Artezon#gh-dark-mode-only">
-  <img alt="My skills" src="https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=Artezon&fields=repo%2Cstars%2Cpr_title%2Cstatus%2Ccreated_date%2Cmerged_date&theme=dark" />
+  <img alt="My skills" src="https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=Artezon&limit=50&sort=stars_desc%2Cmerged_desc&stats=merged_pr&fields=repo%2Cstars%2Cpr_numbers%2Ctotal%2Cmerged&mode=repo-aggregate&theme=dark" />
 </a>
 
 </div>
